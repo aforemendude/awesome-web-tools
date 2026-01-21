@@ -4,8 +4,13 @@ A collection of open source web tools for developers.
 
 Hard requirements:
 
-- Process data locally
+- Data never leaves the browser
 - No ads
+
+Good to have:
+
+- Open source
+- No or minimal tracking
 
 ## JSON Tools
 
