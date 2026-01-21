@@ -1,0 +1,11 @@
+{
+  "name": "awesome-web-tools",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "format": "prettier --write ."
+  },
+  "devDependencies": {
+    "prettier": "3.8.0"
+  }
+}
