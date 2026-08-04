@@ -80,3 +80,5 @@ several PDF tools.
 https://omnitools.app/
 
 Source code: https://github.com/iib0011/omni-tools
+- [FreePNGConvert](https://freepngconvert.com) - Free browser-based WebP to PNG converter. No upload required — all image processing happens client-side for privacy and speed.
+
