@@ -80,3 +80,16 @@ several PDF tools.
 https://omnitools.app/
 
 Source code: https://github.com/iib0011/omni-tools
+
+## Freelance Client Docs
+
+Tools for freelancers and contractors to create client paperwork in the browser.
+
+### Client Close Kit
+
+Free browser-only invoice, quote, receipt, work order, and client paperwork generators. Print or save as PDF. No signup.
+
+https://darweesh128-cmd.github.io/client-close-kit/
+
+Source code: https://github.com/darweesh128-cmd/client-close-kit
+
