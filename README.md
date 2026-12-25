@@ -2,9 +2,9 @@
 
 A collection of open source web tools for developers.
 
-Hard requirements:
+Requirements:
 
-- Open source
+- Open source or under LicenseRef-MITNC-1.0
 - Data never leaves the browser
 - No ads
 
